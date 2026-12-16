@@ -2,7 +2,7 @@
 
 <!-- <img src='https://res.cloudinary.com/dx29auvvm/image/upload/v1741107797/github-banner-christian-peraza_wkuuur.png' /> -->
 
-**Software Development** student with a background in **IT/networking** and **administrative management**. I specialize in building modern, functional web applications focused on user experience (UX/UI). ⛵
+**Software Development** student with a background in **IT/networking** and **administrative management**. I specialize in building modern, functional web applications focused on user experience (UI/UX). ⛵
 
 ## About me
 - 🎓 Currently in the final year of my **Bachelor’s Degree in Software Development**
